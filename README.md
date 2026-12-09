@@ -1,6 +1,6 @@
 # Computer vision mini projects
 
-Four small projects I built to practise core computer-vision techniques: tracking, instance segmentation,
+Four small projects I built to practice core computer-vision techniques: tracking, instance segmentation,
 classification with deep-feature embeddings, and classic machine learning with careful validation.
 
 They were my training ground for a bigger project, **[Lost & Found](https://github.com/nadashaker/lost_and_found)**,
