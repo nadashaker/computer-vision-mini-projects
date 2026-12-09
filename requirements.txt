@@ -1,0 +1,13 @@
+# One environment for all four projects (Python 3.10). These are the exact versions every script was run with.
+# For an NVIDIA GPU, install torch/torchvision first from https://pytorch.org with the CUDA build for your system.
+torch==2.14.1
+torchvision==0.29.1
+ultralytics==8.4.177
+lap==0.5.14
+opencv-python==5.0.0.93
+numpy==2.2.6
+pillow==12.3.0
+requests==2.34.2
+img2vec_pytorch==1.0.2
+scikit-learn==1.7.2
+scikit-image==0.25.2
