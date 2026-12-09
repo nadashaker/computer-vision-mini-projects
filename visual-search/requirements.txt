@@ -1,0 +1,11 @@
+# Visual search only (Python 3.10)
+torch==2.14.1
+torchvision==0.29.1
+ultralytics==8.4.177
+clip @ git+https://github.com/ultralytics/CLIP.git@7ffa84b3bfa40c42ecc1c77147a855e69cb2dd40
+ftfy==6.3.1
+regex==2026.9.29
+flask==3.1.3
+opencv-python==5.0.0.93
+numpy==2.2.6
+pillow==12.3.0
