@@ -3,6 +3,10 @@
 Four small projects I built to practise core computer-vision techniques: tracking, instance segmentation,
 classification with deep-feature embeddings, and classic machine learning with careful validation.
 
+They were my training ground for a bigger project, **[Lost & Found](https://github.com/nadashaker/lost_and_found)**,
+which searches CCTV footage for lost items and people from a text description or a photo. YOLO detection,
+tracking and segmentation, and working with CNN image embeddings, all practised here, became its building blocks.
+
 | Project | What it does | Techniques |
 |---|---|---|
 | [object-tracking](object-tracking) | Tracks people and objects in a video and draws boxes with track IDs | YOLOv8 detection + multi-object tracking (Ultralytics) |
