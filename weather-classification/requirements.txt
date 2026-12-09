@@ -1,0 +1,7 @@
+# Weather classification only (Python 3.10)
+torch==2.14.1
+torchvision==0.29.1
+img2vec_pytorch==1.0.2
+pillow==12.3.0
+numpy==2.2.6
+scikit-learn==1.7.2
