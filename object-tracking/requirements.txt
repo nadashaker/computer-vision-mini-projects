@@ -1,0 +1,7 @@
+# Object tracking only (Python 3.10)
+torch==2.14.1
+torchvision==0.29.1
+ultralytics==8.4.177
+lap==0.5.14  # needed by the tracker
+opencv-python==5.0.0.93
+numpy==2.2.6
